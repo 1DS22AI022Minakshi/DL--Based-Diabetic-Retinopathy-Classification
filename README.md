@@ -1,31 +1,79 @@
-# Diabetic-Retinopathy-Classification
+# 🧠 DL-Based-Diabetic-Retinopathy-Classification
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-green)
+![Deep Learning](https://img.shields.io/badge/Deep-Learning-red)
+![CNN](https://img.shields.io/badge/Model-CNN-orange)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
-## CNN
+DeepDR-Classifier is a **deep learning–based medical image classification project** designed to detect **Diabetic Retinopathy (DR)** from retinal fundus images using CNNs and hybrid ML models.
 
-Training accuracy:94.49
+---
 
-Test accuracy:72.35
+## 📌 Project Overview
 
-## CNN-SVM
+Diabetic Retinopathy is a leading cause of vision loss among diabetic patients.  
+This project leverages **Convolutional Neural Networks (CNNs)** to automatically extract image features and evaluate multiple classification techniques to predict the presence and severity of DR.
 
-Training accuracy:99.5
+---
 
-Test accuracy:71.88
+## 📂 Dataset
 
-## CNN-KNN
+- Retinal fundus images labeled by DR severity
+- Images preprocessed using:
+  - Resizing
+  - Normalization
+  - Train–test split
+- *(Dataset source: Kaggle / APTOS / specify if known)*
 
-Training accuracy:86.48
+---
 
-Test accuracy:72.22
+## 🛠️ Tech Stack
 
-## CNN-Decision tree
+- **Language:** Python  
+- **Libraries:** NumPy, Pandas, OpenCV  
+- **Deep Learning:** TensorFlow / Keras  
+- **Machine Learning:** scikit-learn  
+- **Visualization:** Matplotlib, Seaborn  
 
-Training accuracy:99.5
+---
 
-Test accuracy:64.095
+## 🧠 Models Implemented
 
-## CNN-Gausian Naive bayes
+- CNN (Baseline)
+- CNN + SVM
+- CNN + K-Nearest Neighbors
+- CNN + Decision Tree
+- CNN + Gaussian Naive Bayes
 
-Training accuracy:35.093
+---
 
-Test accuracy:31.47
+## 📊 Model Performance
+
+| Model | Training Accuracy | Test Accuracy |
+|------|------------------:|--------------:|
+| CNN | 94.49% | **72.35%** |
+| CNN + SVM | 99.50% | 71.88% |
+| CNN + KNN | 86.48% | 72.22% |
+| CNN + Decision Tree | 99.50% | 64.09% |
+| CNN + Gaussian NB | 35.09% | 31.47% |
+
+✔ CNN baseline showed the best generalization  
+✔ Hybrid models showed mixed performance  
+
+---
+
+## 📈 Evaluation Metrics
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+- ROC-AUC
+
+---
+
+## 🗂️ Project Structure
+
+
